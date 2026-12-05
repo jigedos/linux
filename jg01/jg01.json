@@ -1,7 +1,6 @@
 {
   "spider": "./759250805_1_1794505074145.jar;md5;53b51f8c239b727ce4cd18dc2c3b7a99",
   "logo": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Ff5309172-1af6-4c4f-a1c5-a4773a1cc718.gif",
-  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "danmaku": "http://127.0.0.1:5266/danmu/webhtv?name={name}&episode={episode}",
   "sites": [
     {
@@ -166,7 +165,7 @@
     },
     {
       "key": "竹隐",
-      "name": "竹隐|APP",
+      "name": "牛来|APP",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -176,7 +175,7 @@
     },
     {
       "key": "玉阶",
-      "name": "玉阶|APP",
+      "name": "香菜|APP",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -186,7 +185,7 @@
     },
     {
       "key": "香篆",
-      "name": "香篆|APP",
+      "name": "浦项|APP",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -212,7 +211,7 @@
     },
     {
       "key": "沐辞",
-      "name": "沐辞|APP",
+      "name": "沐影|APP",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AYdXH70UMM8plqsXPmZuN9zEJQV/2vpn2nM5OAeVwvV966SO86n0qc/65IvyNOY7I8FscuN2i4tnXSoa2eVVhCbvIzsK+OAWQcMwpKHy1zZg"

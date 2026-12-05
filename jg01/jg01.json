@@ -456,7 +456,7 @@
     },
     {
       "key": "AppGhg_ghg",
-      "name": "|纸鸢|动漫",
+      "name": "纸鸢|动漫",
       "type": 3,
       "api": "csp_AppGhg",
       "searchable": 1,
@@ -791,7 +791,7 @@
     }
   ],
 "lives": [{
-            "name": "linux",
+            "name": "地球村",
             "type": 0,
             "url": "https://gh-proxy.com/https://github.com/jigedos/TV/blob/main/zb/today.txt",
             "playerType": 2
@@ -801,7 +801,7 @@
             "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
             "playerType": 2
         }, {
-            "name": "综合直播",
+            "name": "看电视",
             "type": 0,
             "playerType": 2,
             "url": "http://193.123.86.190:14888/TV/iptv.php",
